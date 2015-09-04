@@ -23,7 +23,9 @@ Once you're connected to the database, Portico will show you a view of all of th
 
 ## Modifying records
 
-## Importing tables
+Modifying records is a simple process of directly editing a cell and typing a change or selecting a row (or rows) and making changes in Postico's sidebar:
+
+![connect](images/modify.png)
 
 ## Basic Queries
 
