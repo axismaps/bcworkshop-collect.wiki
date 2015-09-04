@@ -10,3 +10,8 @@ In other ways, tables in a database are similar to spreadsheets:
 
 1. Tables in a database store data about one type of thing (e.g., neighborhoods and their names, sizes, populations).
 1. Their rows (aka records) are used to represent those individual "things" and their columns are used describe those "things".
+
+## Connecting to a database
+
+To connect to an online database, just enter the connection parameters in the favorites window:
+
