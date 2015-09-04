@@ -15,4 +15,4 @@ In other ways, tables in a database are similar to spreadsheets:
 
 To connect to an online database, just enter the connection parameters in the favorites window:
 
-![connect](/Users/bensheesley/Desktop/connect.png)
+![connect](images/connect.png)
