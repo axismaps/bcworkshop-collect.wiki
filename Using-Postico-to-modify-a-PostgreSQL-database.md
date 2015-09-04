@@ -21,3 +21,10 @@ Once you're connected to the database, Portico will show you a view of all of th
 
 ![connect](images/tables.png)
 
+## Modifying records
+
+## Importing tables
+
+## Basic Queries
+
+See the [Template System](https://github.com/axismaps/bcworkshop-services/wiki/Template-System) wiki for a run-down of the basic queries used for bc-workshop.
