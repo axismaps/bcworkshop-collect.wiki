@@ -1,4 +1,5 @@
 While it is possible to [connect to PostGIS databases in ArcGIS](http://resources.arcgis.com/en/help/main/10.2/index.html#/A_quick_tour_of_geodatabases_in_PostgreSQL/002p000000pt000000/), QGIS offers better native support. Once we configure the database connection, it is easy to quickly view data directly in the database. In this guide, we will:
+
 1. Configure and save the QGIS database connection
 2. Load the collected neighborhoods layer
 3. Export that layer to a shapefile
