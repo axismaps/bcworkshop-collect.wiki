@@ -1,1 +1,1 @@
-1. Basics of pgAdmin
+1. What's a database?
