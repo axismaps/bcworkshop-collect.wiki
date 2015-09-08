@@ -42,7 +42,7 @@ _What books cost more than 100?_
      ORDER BY title;
 
 ###PostGIS
-PostGIS is an open-source project that adds spatial functions to PostgreSQL. It allows Postgres to be used as a spatial database. In other words, spatial queries can be used to do GIS types of analyses on the database using geometry. A good discussion on spatial databases and functions can be found [here](http://workshops.boundlessgeo.com/postgis-spatialdbtips/introduction.html#spatial-functions).
+[PostGIS](http://postgis.net/documentation) is an open-source project that adds spatial functions to PostgreSQL. It allows Postgres to be used as a spatial database. In other words, spatial queries can be used to do GIS types of analyses on the database using geometry. A good discussion on spatial databases and functions can be found [here](http://workshops.boundlessgeo.com/postgis-spatialdbtips/introduction.html#spatial-functions).
 
 _What lines intersect this polygon?_
 
