@@ -31,7 +31,7 @@ Modifying records is a simple process of directly editing a cell and typing a ch
 
 ## Basic Queries
 
-#SQL
+###SQL
 SQL is a standard language for accessing and manipulating databases. There's a great introduction [here](http://www.w3schools.com/sql/sql_intro.asp). For example, with SQL you can update or delete records in the database, as well as perform more sophisticated operations such as to combine and create new tables from your data. Learn more about PostgreSQL, the open-source database, [here](http://www.postgresql.org/about/).
 
 _What books cost more than 100?_
@@ -41,7 +41,7 @@ _What books cost more than 100?_
      WHERE price > 100.00
      ORDER BY title;
 
-#PostGIS
+###PostGIS
 PostGIS is an open-source project that adds spatial functions to PostgreSQL. It allows Postgres to be used as a spatial database. In other words, spatial queries can be used to do GIS types of analyses on the database using geometry. A good discussion on spatial databases and functions can be found [here](http://workshops.boundlessgeo.com/postgis-spatialdbtips/introduction.html#spatial-functions).
 
 _What lines intersect this polygon?_
