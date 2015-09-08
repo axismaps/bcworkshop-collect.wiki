@@ -17,17 +17,17 @@ In other ways, tables in a database are similar to spreadsheets:
 
 To connect to an online database, just enter the connection parameters in the favorites window:
 
-![connect](images/connect.png)
+![connect](img/connect.png)
 
 Once you're connected to the database, Portico will show you a view of all of the tables:
 
-![connect](images/tables.png)
+![tables](img/tables.png)
 
 ## Modifying records
 
 Modifying records is a simple process of directly editing a cell and typing a change or selecting a row (or rows) and making changes in Postico's sidebar:
 
-![connect](images/modify.png)
+![modify](img/modify.png)
 
 ## Basic Queries
 
