@@ -44,7 +44,7 @@ Example: _What books cost more than 100.00?_
 ###PostGIS
 [PostGIS](http://postgis.net/documentation) is an open-source project that adds spatial functions to PostgreSQL. It allows Postgres to be used as a spatial database. In other words, spatial queries can be employed to do GIS types of analyses using the geometry of features. A good discussion on spatial databases and functions can be found [here](http://workshops.boundlessgeo.com/postgis-spatialdbtips/introduction.html#spatial-functions).
 
-Example: _What lines intersect these polygons?_
+Example: _What rivers intersect these countries?_
 
     SELECT * FROM rivers
     WHERE ST_Intersects( country.geom, rivers.geom );
