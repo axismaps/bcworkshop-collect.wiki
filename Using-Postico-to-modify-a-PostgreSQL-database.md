@@ -52,12 +52,13 @@ SELECT name, description FROM neighborhoods WHERE id = 209
 Returns a table with the name and description columns from the neighborhoods table for the single record with an id of 209.
 
 ```
-SELECT neighborhoods.name, organizations.name
-FROM neighborhoods
-INNER JOIN organization_lookup
-ON neighborhoods.id = neighborhood
-INNER JOIN organizations
-ON organization = organizations.id
+SELECT neighborhoods.name,
+       organizations.name
+FROM   neighborhoods
+       INNER JOIN organization_lookup
+               ON neighborhoods.id = neighborhood
+       INNER JOIN organizations
+               ON organization = organizations.id
 ```
 Returns a table with the two `name` columns from the `neighborhoods` and `organizations` tables. The `organization_lookup` table serves as a bridge, allowing the join between neighborhoods and organizations to be made.
 
