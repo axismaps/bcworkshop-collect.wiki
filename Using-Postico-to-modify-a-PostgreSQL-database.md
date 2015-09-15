@@ -19,7 +19,7 @@ To connect to the online database, open Postico and enter the connection paramet
 
 ![connect](img/connect.png)
 
-Once you're connected to the database, Portico will show you a view of all of the tables. Double-click a table to view its contents.
+Once you're connected to the database, Postico will show you a view of all of the tables. Double-click a table to view its contents.
 
 ![tables](img/tables.png)
 
