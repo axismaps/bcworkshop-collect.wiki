@@ -15,11 +15,11 @@ In other ways, tables in a database are similar to spreadsheets:
 
 ## Connecting to a database
 
-To connect to an online database, just enter the connection parameters in the favorites window:
+To connect to the online database, open Postico and enter the connection parameters in a new favorites window. Then click `Connect`:
 
 ![connect](img/connect.png)
 
-Once you're connected to the database, Portico will show you a view of all of the tables:
+Once you're connected to the database, Portico will show you a view of all of the tables. Double-click a table to view its contents.
 
 ![tables](img/tables.png)
 
@@ -34,19 +34,24 @@ Modifying records is a simple process of directly editing a cell and typing a ch
 ###SQL
 SQL is a standard language for accessing and manipulating databases. There's a great introduction [here](http://www.w3schools.com/sql/sql_intro.asp). For example, with SQL you can update or delete records in the database, as well as perform more sophisticated operations such as to combine and create new tables from your data. Learn more about PostgreSQL, the open-source database, [here](http://www.postgresql.org/about/).
 
-Example: _What books cost more than 100.00?_
+Try a few simple queries on the bcworkshop database:
 
-    SELECT *
-     FROM  Book
-     WHERE price > 100.00
-     ORDER BY title;
+```
+SELECT * FROM neighborhoods
+```
+Returns a table of all of the columns from the neighborhoods table.
+
+```
+SELECT name, description FROM neighborhoods
+```
+Returns a table with just the name and description columns from the neighborhoods table.
+
+```
+SELECT name, description FROM neighborhoods WHERE id = 209
+```
+Returns a table with the name and description columns from the neighborhoods table for the single record with an id of 209.
 
 ###PostGIS
-[PostGIS](http://postgis.net/documentation) is an open-source project that adds spatial functions to PostgreSQL. It allows Postgres to be used as a spatial database. In other words, spatial queries can be employed to do GIS types of analyses using the geometry of features. A good discussion on spatial databases and functions can be found [here](http://workshops.boundlessgeo.com/postgis-spatialdbtips/introduction.html#spatial-functions).
+[PostGIS](http://postgis.net/documentation) is open-source software that adds spatial functions to PostgreSQL. In other words, it allows Postgres to be used as a spatial database. Spatial queries can be written to do GIS types of analyses using the geometry of features. A good discussion on spatial databases and functions can be found [here](http://workshops.boundlessgeo.com/postgis-spatialdbtips/introduction.html#spatial-functions).
 
-Example: _What rivers intersect these countries?_
-
-    SELECT * FROM rivers
-    WHERE ST_Intersects( country.geom, rivers.geom );
-
-See the [Template System](https://github.com/axismaps/bcworkshop-services/wiki/Template-System) wiki for a run-down of the basic queries used for bc-workshop.
+See the [Template System](https://github.com/axismaps/bcworkshop-services/wiki/Template-System) wiki for a run-down of the basic queries used for bcworkshop.
