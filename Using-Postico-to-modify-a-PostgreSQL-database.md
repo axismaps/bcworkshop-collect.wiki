@@ -11,7 +11,7 @@ In other ways, tables in a database are similar to spreadsheets:
 1. Tables in a database store data about one type of thing (e.g., neighborhoods and their names, sizes, populations).
 1. Their rows (aka records) are used to represent those individual "things" and their columns are used describe those "things".
 
-> **PRIMARY KEY:** One kind of database constraint is called a `Primary Key`, which is used to uniquely identify records in a table. A `Primary Key` column can play an important role in joining tables of data together. Where key values match across tables, rows of data can be aligned. That makes it possible to return attributes from any of the joined tables given a single primary key.
+> **PRIMARY KEY:** One kind of database constraint is called a `Primary Key`, which is used to uniquely identify records in a table. It ensures data integrity within a column by not allowing duplicate values. A `Primary Key` column is sometimes used to join tables of data together when linked with another kind of  constraint called a `foreign key`.
 
 ## Connecting to a database
 
