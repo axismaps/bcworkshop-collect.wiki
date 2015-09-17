@@ -52,15 +52,9 @@ SELECT name, description FROM neighborhoods WHERE id = 209
 Returns a table with the name and description columns from the neighborhoods table for the single record with an id of 209.
 
 ```
-SELECT neighborhoods.name,
-       organizations.name
-FROM   neighborhoods
-       INNER JOIN organization_lookup
-               ON neighborhoods.id = neighborhood
-       INNER JOIN organizations
-               ON organization = organizations.id
+SELECT neighborhoods.id, name, link FROM neighborhoods INNER JOIN resources ON neighborhoods.id = neighborhood
 ```
-Returns a table with the two `name` columns from the `neighborhoods` and `organizations` tables. The `organization_lookup` table serves as a bridge, allowing the join between neighborhoods and organizations to be made.
+Returns a table with the `id` and `name` columns from the `neighborhoods` table and the `link` column from the `resources` table.
 
 ###PostGIS
 [PostGIS](http://postgis.net/documentation) is open-source software that adds spatial functions to PostgreSQL. In other words, it allows Postgres to be used as a spatial database. Spatial queries can be written to do GIS types of analyses using the geometry of features. A good discussion on spatial databases and functions can be found [here](http://workshops.boundlessgeo.com/postgis-spatialdbtips/introduction.html#spatial-functions).
